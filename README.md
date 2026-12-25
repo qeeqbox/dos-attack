@@ -50,7 +50,6 @@ Modify the script so that one PC sends 5 requests sequentially, waiting 2 second
 Rut it, all five clients sent the requests simultaneously, but only two successfully received them
 
 ```sh
-python3 dos.py 
 PC 1 | Client 3 | Status 200 | 1.01s
 PC 1 | Client 1 | Status 200 | 1.01s
 PC 1 | Client 2 | Failed
