@@ -40,7 +40,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="VlZJjd0EZsRH42GFSR2I-45" value="" style="curved=1;endArrow=none;html=1;flowAnimation=1;strokeColor=#FF0000;startArrow=classic;startFill=1;" parent="1" edge="1">
+        <mxCell id="VlZJjd0EZsRH42GFSR2I-45" value="" style="curved=1;endArrow=none;html=1;flowAnimation=1;strokeColor=#FF0000;startArrow=classic;startFill=1;flowAnimationDirection=reverse;" parent="1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="645" y="330" as="sourcePoint" />
             <mxPoint x="265" y="330" as="targetPoint" />
