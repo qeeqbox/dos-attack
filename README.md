@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos/main/content/dos.svg"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos-attack/main/content/dos-attack.svg"></p>
 
 A Denial-of-Service (DoS) attack is a cybersecurity threat in which an attacker aims to make a system, server, application, or network unavailable to legitimate users. This is accomplished by exhausting its resources or causing service disruptions.
 
@@ -35,18 +35,18 @@ The main objective of a DoS attack is to compromise availability by depleting re
 
 Clone this current repo recursively
 ```sh
-git clone --recurse-submodules https://github.com/qeeqbox/dos
+git clone --recurse-submodules https://github.com/qeeqbox/dos-attack
 ```
 Run the webapp using Python
 ```sh
-python3 dos/vulnerable-web-app/webapp.py
+python3 dos-attack/vulnerable-web-app/webapp.py
 ```
 Change the max-clients value in the config.xml to 2
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos/main/content/1.png"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos-attack/main/content/1.png"></p>
 Open the webapp stats page in your browser 127.0.0.1:5142/stats
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos/main/content/2.png"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos-attack/main/content/2.png"></p>
 Modify the script so that one PC sends 5 requests sequentially, waiting 2 seconds between each request
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos/main/content/3.png"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dos-attack/main/content/3.png"></p>
 Rut it, all five clients sent the requests simultaneously, but only two successfully received them
 
 ```sh
